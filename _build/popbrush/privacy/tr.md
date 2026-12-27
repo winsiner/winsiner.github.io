@@ -19,14 +19,14 @@ Bölümler, yıldızlar, galeri, yarım kalan oyunlar ve ayarlar cihazınızda s
 ## Sunucumuzun sakladıkları
 
 - **Sıralama.** Sonsuz modda bir oyun bittiğinde oyun, tahtanın başlangıç numarasını ve dokunduğunuz kareleri gönderir. Sunucu puanı bunlardan hesaplar ve bunları saklamaz. Rastgele bir oyuncu kimliğini, günün, haftanın, ayın ve tüm zamanların en iyi puanınızı ve bu puana ne zaman ulaştığınızı saklar. Puanları sıralamada tüm oyuncular görür.
-- **Takma ad.** Bir ad girerseniz sıralamada tüm oyuncular görebilir. Lütfen gerçek adınızı kullanmayın. Ad girmezseniz “Player#” ve oyuncu kimliğinizden dört karakterle görünürsünüz.
+- **Takma ad.** Bir ad girerseniz sıralamada tüm oyuncular görebilir. Lütfen gerçek adınızı kullanmayın. Ad girmezseniz “Player#” ve oyuncu kimliğinizden dört karakterle görünürsünüz. Takma adı yalnızca 16 yaşından büyük olduğunu belirten oyuncular girebilir.
 - **Oyun hesabı.** Cihazınızda Game Center oturumu açıksa veya Play Games’i bağlarsanız sunucu, Apple’ın ya da Google’ın bu oyuna verdiği oyuncu kimliğini ve ilerlemenizi saklar: bölümler, yıldızlar, rekorlar, oyun sayısı, günün görevi, seriler, bonus damlaları ve galerinizdeki resimler. Böylece yeni bir cihazda devam edebilirsiniz. Adınızı, e-posta adresinizi veya arkadaşlarınızı almayız. Play Games’i yalnızca 16 yaşından büyük olduğunu belirten oyuncular kullanabilir.
 - **Bildirimler.** Bir takma adı bildirirseniz sunucu sizin ve bildirilen oyuncunun oyuncu kimliğini saklar.
 - **Bağlantı.** IP adresiniz cihazınıza yanıt vermek için gereklidir ve aşırı istekleri durdurmak için kısa süre kullanılır. Onu veritabanımıza veya günlüklerimize yazmayız. Bir sorun olursa hata mesajı en fazla 7 gün saklanır.
 
 ## Reklamlar
 
-Oyunu sürdürebilmek için Google AdMob reklamları gösteririz. İlk reklamdan önce oyun doğum yılınızı sorar. Yıl ne saklanır ne de gönderilir. Cihazda yalnızca çocuk sayılıp sayılmadığınız tutulur.
+Oyunu sürdürebilmek için Google AdMob reklamları gösteririz. İlk reklamdan veya ilk takma addan önce oyun doğum yılınızı sorar. Yıl ne saklanır ne de gönderilir. Cihazda yalnızca çocuk sayılıp sayılmadığınız tutulur.
 
 - **16 yaşında veya daha küçük ya da yanıt yok:** Google’dan yalnızca çocuklara yönelik, kişiselleştirilmemiş reklam isteriz ve oyun izleme izni istemez.
 - **16 yaşından büyük:** Reklamlar kişiselleştirilebilir. Yasanın gerektirdiği yerlerde önce Google’ın onay formu gösterilir. iPhone ve iPad’de Apple’ın izleme sorusu da gösterilir.

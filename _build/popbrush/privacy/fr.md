@@ -19,14 +19,14 @@ Les niveaux, les étoiles, la galerie, les parties en cours et les paramètres s
 ## Ce que garde notre serveur
 
 - **Classement.** Quand vous terminez une partie sans fin, le jeu envoie le numéro de départ du plateau et les cases touchées. Le serveur s’en sert pour calculer le score et ne les garde pas. Il garde un identifiant de joueur aléatoire, votre meilleur score du jour, de la semaine, du mois et de tous les temps, et le moment où vous l’avez atteint. Tous les joueurs voient les scores du classement.
-- **Pseudo.** Si vous en saisissez un, tous les joueurs peuvent le voir dans le classement. N’utilisez pas votre vrai nom. Sans pseudo, vous apparaissez comme « Player# » suivi de quatre caractères de votre identifiant de joueur.
+- **Pseudo.** Si vous en saisissez un, tous les joueurs peuvent le voir dans le classement. N’utilisez pas votre vrai nom. Sans pseudo, vous apparaissez comme « Player# » suivi de quatre caractères de votre identifiant de joueur. Seuls les joueurs qui indiquent avoir plus de 16 ans peuvent en saisir un.
 - **Compte de jeu.** Si votre appareil est connecté à Game Center, ou si vous connectez Play Jeux, le serveur garde l’identifiant de joueur qu’Apple ou Google donne à ce jeu, ainsi que votre progression : niveaux, étoiles, records, nombre de parties, défi du jour, séries, gouttes bonus et tableaux de votre galerie. Vous pouvez ainsi continuer sur un nouvel appareil. Nous ne recevons ni votre nom, ni votre adresse e-mail, ni vos amis. Seuls les joueurs qui indiquent avoir plus de 16 ans peuvent utiliser Play Jeux.
 - **Signalements.** Si vous signalez un pseudo, le serveur garde votre identifiant de joueur et celui du joueur signalé.
 - **Connexion.** Votre adresse IP est nécessaire pour répondre à votre appareil et sert un instant à bloquer les afflux de requêtes. Nous ne l’inscrivons ni dans notre base de données ni dans nos journaux. En cas de problème, le message d’erreur est conservé jusqu’à 7 jours.
 
 ## Publicités
 
-Nous affichons des publicités Google AdMob pour financer le jeu. Avant la première, le jeu demande votre année de naissance. L’année n’est ni enregistrée ni envoyée. L’appareil retient seulement si vous êtes considéré comme un enfant.
+Nous affichons des publicités Google AdMob pour financer le jeu. Avant la première ou avant votre premier pseudo, le jeu demande votre année de naissance. L’année n’est ni enregistrée ni envoyée. L’appareil retient seulement si vous êtes considéré comme un enfant.
 
 - **16 ans ou moins, ou pas de réponse :** nous demandons à Google uniquement des publicités destinées aux enfants et non personnalisées, et le jeu ne demande pas l’autorisation de suivi.
 - **Plus de 16 ans :** les publicités peuvent être personnalisées. Là où la loi l’exige, le formulaire de consentement de Google s’affiche d’abord. Sur iPhone et iPad, la question d’Apple sur le suivi s’affiche aussi.

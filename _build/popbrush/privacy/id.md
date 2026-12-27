@@ -19,14 +19,14 @@ Level, bintang, galeri, permainan yang belum selesai, dan pengaturan disimpan di
 ## Yang disimpan server kami
 
 - **Peringkat.** Setelah satu permainan tanpa akhir selesai, game mengirim nomor awal papan dan kotak yang kamu ketuk. Server menghitung skor dari situ dan tidak menyimpannya. Yang disimpan adalah ID pemain acak, skor terbaikmu hari itu, minggu itu, bulan itu, dan sepanjang masa, serta kapan skor itu dicapai. Semua pemain bisa melihat skor di peringkat.
-- **Nama panggilan.** Jika kamu mengisinya, semua pemain bisa melihatnya di peringkat. Jangan gunakan nama aslimu. Tanpa nama panggilan, kamu tampil sebagai “Player#” dengan empat karakter dari ID pemainmu.
+- **Nama panggilan.** Jika kamu mengisinya, semua pemain bisa melihatnya di peringkat. Jangan gunakan nama aslimu. Tanpa nama panggilan, kamu tampil sebagai “Player#” dengan empat karakter dari ID pemainmu. Hanya pemain yang menjawab berusia di atas 16 tahun yang bisa mengisinya.
 - **Akun game.** Jika perangkatmu masuk ke Game Center, atau kamu menghubungkan Play Game, server menyimpan ID pemain yang diberikan Apple atau Google kepada game ini, beserta progresmu: level, bintang, rekor, jumlah permainan, tantangan harian, rentetan menang, tetes bonus, dan lukisan di galerimu. Dengan begitu kamu bisa lanjut di perangkat baru. Kami tidak menerima nama, alamat email, atau daftar temanmu. Play Game hanya bisa dipakai pemain yang menjawab berusia di atas 16 tahun.
 - **Laporan.** Jika kamu melaporkan nama panggilan, server menyimpan ID pemainmu dan ID pemain yang dilaporkan.
 - **Koneksi.** Alamat IP diperlukan untuk menjawab perangkatmu dan dipakai sebentar untuk menahan banjir permintaan. Kami tidak menulisnya ke basis data atau log. Jika ada masalah, pesan kesalahan disimpan paling lama 7 hari.
 
 ## Iklan
 
-Kami menampilkan iklan Google AdMob untuk membiayai game ini. Sebelum iklan pertama, game menanyakan tahun lahirmu. Tahun itu tidak disimpan dan tidak dikirim. Perangkat hanya menyimpan apakah kamu dianggap anak-anak.
+Kami menampilkan iklan Google AdMob untuk membiayai game ini. Sebelum iklan pertama atau nama panggilan pertama, game menanyakan tahun lahirmu. Tahun itu tidak disimpan dan tidak dikirim. Perangkat hanya menyimpan apakah kamu dianggap anak-anak.
 
 - **16 tahun ke bawah, atau tidak menjawab:** kami hanya meminta iklan untuk anak-anak yang tidak dipersonalisasi dari Google, dan game tidak meminta izin pelacakan.
 - **Di atas 16 tahun:** iklan bisa dipersonalisasi. Di tempat yang diwajibkan hukum, formulir persetujuan Google muncul lebih dulu. Di iPhone dan iPad, pertanyaan Apple tentang pelacakan juga muncul.

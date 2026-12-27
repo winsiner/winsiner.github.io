@@ -19,14 +19,14 @@ Stages, stars, gallery, unfinished games and settings are kept on your device. S
 ## What our server keeps
 
 - **Ranking.** When you finish an endless game, the game sends the starting number of the board and the cells you tapped. The server works out your score from them and does not keep them. It keeps a random player ID, your best score of the day, week, month and of all time, and when you reached it. The ranking shows your score to all players.
-- **Nickname.** If you enter one, all players can see it in the ranking. Please do not use your real name. Without one you appear as “Player#” with four characters of your player ID.
+- **Nickname.** If you enter one, all players can see it in the ranking. Please do not use your real name. Without one you appear as “Player#” with four characters of your player ID. Only players who answer that they are over 16 can enter one.
 - **Game account.** If your device is signed in to Game Center, or you connect Play Games, the server keeps the player ID that Apple or Google gives this game, together with your progress: stages, stars, records, number of games, daily challenge, streaks, bonus drops and the pictures in your gallery. This is how your progress comes back on a new device. We do not receive your name, email address or friends. Play Games can only be used by players whose answer shows they are over 16.
 - **Reports.** If you report a nickname, the server keeps your player ID and the ID of the reported player.
 - **Connection.** Your IP address is needed to answer your device and is used for a moment to stop floods of requests. We do not write it to our database or our logs. If something goes wrong, an error message is kept for up to 7 days.
 
 ## Ads
 
-We show ads from Google AdMob to pay for the game. Before the first ad, the game asks for your year of birth. The year is neither stored nor sent. The device only keeps whether you count as a child.
+We show ads from Google AdMob to pay for the game. Before the first ad or your first nickname, the game asks for your year of birth. The year is neither stored nor sent. The device only keeps whether you count as a child.
 
 - **16 or younger, or no answer:** we ask Google for child-directed, non-personalized ads only, and the game does not ask for permission to track.
 - **Older than 16:** ads may be personalized. Where the law requires it, Google’s form asks for your consent first. On iPhone and iPad, Apple’s question about tracking comes as well.

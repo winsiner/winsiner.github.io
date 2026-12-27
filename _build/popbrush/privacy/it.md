@@ -19,14 +19,14 @@ Livelli, stelle, galleria, partite in corso e impostazioni sono salvati sul tuo 
 ## Che cosa conserva il nostro server
 
 - **Classifica.** Al termine di una partita infinita, il gioco invia il numero iniziale del tabellone e le caselle che hai toccato. Il server li usa per calcolare il punteggio e non li conserva. Conserva un ID giocatore casuale, il tuo miglior punteggio del giorno, della settimana, del mese e di sempre, e quando l’hai ottenuto. Tutti i giocatori vedono i punteggi in classifica.
-- **Nickname.** Se ne inserisci uno, tutti i giocatori possono vederlo in classifica. Non usare il tuo vero nome. Senza nickname appari come “Player#” con quattro caratteri del tuo ID giocatore.
+- **Nickname.** Se ne inserisci uno, tutti i giocatori possono vederlo in classifica. Non usare il tuo vero nome. Senza nickname appari come “Player#” con quattro caratteri del tuo ID giocatore. Può inserirlo solo chi risponde di avere più di 16 anni.
 - **Account di gioco.** Se il dispositivo ha effettuato l’accesso a Game Center, o se colleghi Play Giochi, il server conserva l’ID giocatore che Apple o Google fornisce a questo gioco, insieme ai tuoi progressi: livelli, stelle, record, numero di partite, sfida del giorno, serie, gocce bonus e quadri della galleria. Così puoi continuare su un nuovo dispositivo. Non riceviamo nome, indirizzo email o amici. Play Giochi può essere usato solo da chi risponde di avere più di 16 anni.
 - **Segnalazioni.** Se segnali un nickname, il server conserva il tuo ID giocatore e quello del giocatore segnalato.
 - **Connessione.** Il tuo indirizzo IP serve per rispondere al dispositivo ed è usato per un momento per fermare un eccesso di richieste. Non lo scriviamo nel database né nei registri. Se qualcosa va storto, il messaggio di errore è conservato fino a 7 giorni.
 
 ## Pubblicità
 
-Mostriamo annunci di Google AdMob per sostenere il gioco. Prima del primo annuncio, il gioco chiede il tuo anno di nascita. L’anno non viene né salvato né inviato. Sul dispositivo resta solo se vieni considerato un bambino.
+Mostriamo annunci di Google AdMob per sostenere il gioco. Prima del primo annuncio o del primo nickname, il gioco chiede il tuo anno di nascita. L’anno non viene né salvato né inviato. Sul dispositivo resta solo se vieni considerato un bambino.
 
 - **16 anni o meno, o nessuna risposta:** chiediamo a Google solo annunci per bambini e non personalizzati, e il gioco non chiede il permesso di tracciamento.
 - **Più di 16 anni:** gli annunci possono essere personalizzati. Dove la legge lo richiede, appare prima il modulo di consenso di Google. Su iPhone e iPad appare anche la domanda di Apple sul tracciamento.

@@ -19,14 +19,14 @@ Los niveles, las estrellas, la galería, las partidas sin terminar y los ajustes
 ## Lo que guarda nuestro servidor
 
 - **Clasificación.** Al terminar una partida sin fin, el juego envía el número inicial del tablero y las casillas que has tocado. El servidor calcula con ellos la puntuación y no los guarda. Guarda un ID de jugador aleatorio, tu mejor puntuación del día, de la semana, del mes y de siempre, y cuándo la lograste. Todos los jugadores ven las puntuaciones en la clasificación.
-- **Apodo.** Si escribes uno, todos los jugadores pueden verlo en la clasificación. No uses tu nombre real, por favor. Sin apodo apareces como «Player#» con cuatro caracteres de tu ID de jugador.
+- **Apodo.** Si escribes uno, todos los jugadores pueden verlo en la clasificación. No uses tu nombre real, por favor. Sin apodo apareces como «Player#» con cuatro caracteres de tu ID de jugador. Solo pueden escribir uno quienes responden que tienen más de 16 años.
 - **Cuenta de juego.** Si tu dispositivo tiene la sesión iniciada en Game Center, o conectas Play Juegos, el servidor guarda el ID de jugador que Apple o Google da a este juego, junto con tu progreso: niveles, estrellas, récords, número de partidas, reto del día, rachas, gotas de bonificación y los cuadros de tu galería. Así puedes seguir en un dispositivo nuevo. No recibimos tu nombre, correo ni amigos. Solo pueden usar Play Juegos quienes responden que tienen más de 16 años.
 - **Denuncias.** Si denuncias un apodo, el servidor guarda tu ID de jugador y el del jugador denunciado.
 - **Conexión.** Tu dirección IP es necesaria para responder a tu dispositivo y se usa un momento para frenar avalanchas de peticiones. No la escribimos en la base de datos ni en los registros. Si algo falla, el mensaje de error se conserva hasta 7 días.
 
 ## Anuncios
 
-Mostramos anuncios de Google AdMob para mantener el juego. Antes del primer anuncio, el juego pregunta tu año de nacimiento. El año no se guarda ni se envía. En el dispositivo solo queda si se te trata como menor.
+Mostramos anuncios de Google AdMob para mantener el juego. Antes del primer anuncio o del primer apodo, el juego pregunta tu año de nacimiento. El año no se guarda ni se envía. En el dispositivo solo queda si se te trata como menor.
 
 - **16 años o menos, o sin respuesta:** pedimos a Google solo anuncios para niños y no personalizados, y el juego no pide permiso de seguimiento.
 - **Más de 16 años:** los anuncios pueden ser personalizados. Donde la ley lo exige, aparece antes el formulario de consentimiento de Google. En iPhone y iPad aparece también la pregunta de Apple sobre el seguimiento.

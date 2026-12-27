@@ -19,14 +19,14 @@ Level, Sterne, Galerie, angefangene Spiele und Einstellungen werden auf deinem G
 ## Was unser Server speichert
 
 - **Bestenliste.** Nach einem Endlosspiel sendet das Spiel die Startnummer des Spielfelds und die angetippten Felder. Der Server berechnet daraus die Punktzahl und speichert sie nicht. Er speichert eine zufällige Spieler-ID, deine beste Punktzahl des Tages, der Woche, des Monats und aller Zeiten sowie den Zeitpunkt. Alle Spieler sehen die Punktzahlen in der Bestenliste.
-- **Spitzname.** Gibst du einen ein, können ihn alle Spieler in der Bestenliste sehen. Bitte verwende nicht deinen echten Namen. Ohne Spitznamen erscheinst du als „Player#“ mit vier Zeichen deiner Spieler-ID.
+- **Spitzname.** Gibst du einen ein, können ihn alle Spieler in der Bestenliste sehen. Bitte verwende nicht deinen echten Namen. Ohne Spitznamen erscheinst du als „Player#“ mit vier Zeichen deiner Spieler-ID. Eingeben können ihn nur Spieler, die angeben, älter als 16 zu sein.
 - **Spielkonto.** Ist dein Gerät bei Game Center angemeldet oder verbindest du Play Spiele, speichert der Server die Spieler-ID, die Apple oder Google diesem Spiel gibt, zusammen mit deinem Fortschritt: Level, Sterne, Rekorde, Anzahl der Spiele, Tagesaufgabe, Serien, Bonustropfen und die Bilder deiner Galerie. So kannst du auf einem neuen Gerät weiterspielen. Name, E-Mail-Adresse und Freunde erhalten wir nicht. Play Spiele können nur Spieler nutzen, die angeben, älter als 16 zu sein.
 - **Meldungen.** Meldest du einen Spitznamen, speichert der Server deine Spieler-ID und die des gemeldeten Spielers.
 - **Verbindung.** Deine IP-Adresse wird gebraucht, um deinem Gerät zu antworten, und kurz verwendet, um massenhafte Anfragen zu stoppen. Wir schreiben sie weder in die Datenbank noch in Protokolle. Geht etwas schief, wird die Fehlermeldung bis zu 7 Tage aufbewahrt.
 
 ## Werbung
 
-Wir zeigen Werbung von Google AdMob, um das Spiel zu finanzieren. Vor der ersten Anzeige fragt das Spiel nach deinem Geburtsjahr. Das Jahr wird weder gespeichert noch gesendet. Das Gerät merkt sich nur, ob du als Kind giltst.
+Wir zeigen Werbung von Google AdMob, um das Spiel zu finanzieren. Vor der ersten Anzeige oder dem ersten Spitznamen fragt das Spiel nach deinem Geburtsjahr. Das Jahr wird weder gespeichert noch gesendet. Das Gerät merkt sich nur, ob du als Kind giltst.
 
 - **16 oder jünger oder keine Angabe:** Wir fordern bei Google nur kindgerechte, nicht personalisierte Werbung an, und das Spiel fragt nicht nach der Erlaubnis zum Tracking.
 - **Älter als 16:** Werbung kann personalisiert sein. Wo das Gesetz es verlangt, erscheint vorher das Einwilligungsformular von Google. Auf iPhone und iPad kommt außerdem Apples Frage zum Tracking.
