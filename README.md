@@ -12,6 +12,8 @@ winsiner의 게임 랜딩 페이지 모음. `https://winsiner.github.io/` 에 �
 /onecolor/                          → OneColor 랜딩
 /onecolor/s/?score=287&mode=classic → 점수 공유 (mode: classic | time-attack | endless)
 /onecolor/privacy.html              → 개인정보처리방침
+/popbrush/privacy/<언어>             → 팝브러시 개인정보처리방침 (12개 언어)
+/popbrush/support/<언어>             → 팝브러시 문의·데이터 삭제 안내
 /.well-known/apple-app-site-association  → iOS Universal Link 검증 (모든 앱 통합)
 /.well-known/assetlinks.json        → Android App Link 검증 (모든 앱 통합)
 ```
@@ -27,6 +29,11 @@ winsiner의 게임 랜딩 페이지 모음. `https://winsiner.github.io/` 에 �
 - `sha256_cert_fingerprints` 는 **Play App Signing의 키** SHA-256 (본인 업로드 키가 아님)
 - Play Console → Setup → App integrity → App signing key certificate → SHA-256 복사
 - 변경 후 검증: `https://digitalassetlinks.googleapis.com/v1/statements:list?source.web.site=https://winsiner.github.io&relation=delegate_permission/common.handle_all_urls`
+
+### 팝브러시 처리방침과 안내
+- `popbrush/`의 HTML은 고치지 말고 `_build/popbrush/`의 Markdown을 고친 뒤 `node _build/build-popbrush.mjs`를 실행
+- 처리방침 내용을 바꾸면 스크립트의 시행일(`EFFECTIVE`)도 바꿀 것
+- 앱(winsiner/popbrush)이 저장하거나 보내는 정보가 바뀌면 12개 언어를 함께 고칠 것
 
 ## GitHub Pages 활성화
 
