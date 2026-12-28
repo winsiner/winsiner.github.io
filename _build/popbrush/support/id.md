@@ -1,6 +1,6 @@
 # Bantuan dan penghapusan data Popbrush
 
-Popbrush dibuat oleh winsiner. Untuk pertanyaan tentang game ini, tulis ke {{contact}}. Sebutkan perangkat yang kamu pakai dan apa yang terjadi.
+Popbrush dibuat oleh Siner. Untuk pertanyaan tentang game ini, tulis ke {{contact}}. Sebutkan perangkat yang kamu pakai dan apa yang terjadi.
 
 ## Menghapus data lewat game
 

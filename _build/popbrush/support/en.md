@@ -1,6 +1,6 @@
 # Popbrush help and data deletion
 
-Popbrush is made by winsiner. Write to {{contact}} with any question about the game. Please say which device you use and what happened.
+Popbrush is made by Siner. Write to {{contact}} with any question about the game. Please say which device you use and what happened.
 
 ## Delete your data in the game
 

@@ -1,6 +1,6 @@
 # Popbrush: ayuda y eliminación de datos
 
-Popbrush es un juego de winsiner. Escribe a {{contact}} con cualquier pregunta sobre el juego. Indica qué dispositivo usas y qué ha pasado.
+Popbrush es un juego de Siner. Escribe a {{contact}} con cualquier pregunta sobre el juego. Indica qué dispositivo usas y qué ha pasado.
 
 ## Borrar tus datos en el juego
 

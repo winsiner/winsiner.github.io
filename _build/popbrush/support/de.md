@@ -1,6 +1,6 @@
 # Popbrush: Hilfe und Datenlöschung
 
-Popbrush ist ein Spiel von winsiner. Schreib bei Fragen zum Spiel an {{contact}} und nenne dein Gerät und was passiert ist.
+Popbrush ist ein Spiel von Siner. Schreib bei Fragen zum Spiel an {{contact}} und nenne dein Gerät und was passiert ist.
 
 ## Daten im Spiel löschen
 
