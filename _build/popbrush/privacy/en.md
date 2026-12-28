@@ -2,7 +2,7 @@
 
 Effective {{date}}
 
-This policy is about the mobile game Popbrush, made by winsiner (“we”). It says what the game stores, where, and why. Questions go to {{contact}}.
+This policy is about the mobile game Popbrush, made by Siner (“we”). It says what the game stores, where, and why. Questions go to {{contact}}.
 
 ## In short
 
@@ -81,4 +81,4 @@ If this policy changes, the new version appears here with a new date. We announc
 
 ## Contact
 
-winsiner, {{contact}}
+Siner, {{contact}}

@@ -1,6 +1,6 @@
 # Popbrush 說明與資料刪除
 
-Popbrush 由 winsiner 製作。如有關於遊戲的問題，請來信 {{contact}}，並說明您使用的裝置和遇到的情況。
+Popbrush 由 Siner 製作。如有關於遊戲的問題，請來信 {{contact}}，並說明您使用的裝置和遇到的情況。
 
 ## 在遊戲中刪除資料
 

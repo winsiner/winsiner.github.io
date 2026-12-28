@@ -2,7 +2,7 @@
 
 Yürürlük tarihi: {{date}}
 
-Bu politika, winsiner (“biz”) tarafından yapılan mobil oyun Popbrush için geçerlidir. Oyunun neyi, nerede ve neden sakladığını anlatır. Sorularınız için {{contact}} adresine yazın.
+Bu politika, Siner (“biz”) tarafından yapılan mobil oyun Popbrush için geçerlidir. Oyunun neyi, nerede ve neden sakladığını anlatır. Sorularınız için {{contact}} adresine yazın.
 
 ## Kısaca
 
@@ -81,4 +81,4 @@ Bu politika değişirse yeni sürüm yeni tarihle burada yayımlanır. Önemli d
 
 ## İletişim
 
-winsiner, {{contact}}
+Siner, {{contact}}

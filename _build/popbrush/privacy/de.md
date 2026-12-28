@@ -2,7 +2,7 @@
 
 Gültig ab: {{date}}
 
-Diese Erklärung gilt für das Handyspiel Popbrush von winsiner („wir“). Sie beschreibt, was das Spiel speichert, wo und warum. Fragen bitte an {{contact}}.
+Diese Erklärung gilt für das Handyspiel Popbrush von Siner („wir“). Sie beschreibt, was das Spiel speichert, wo und warum. Fragen bitte an {{contact}}.
 
 ## Kurz gesagt
 
@@ -81,4 +81,4 @@ Alle Verbindungen zwischen Spiel und Server sind verschlüsselt. Niemand kann al
 
 ## Kontakt
 
-winsiner, {{contact}}
+Siner, {{contact}}

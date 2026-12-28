@@ -2,7 +2,7 @@
 
 In vigore dal: {{date}}
 
-Questa informativa riguarda il gioco per dispositivi mobili Popbrush, creato da winsiner (“noi”). Spiega che cosa salva il gioco, dove e perché. Per qualsiasi domanda scrivi a {{contact}}.
+Questa informativa riguarda il gioco per dispositivi mobili Popbrush, creato da Siner (“noi”). Spiega che cosa salva il gioco, dove e perché. Per qualsiasi domanda scrivi a {{contact}}.
 
 ## In breve
 
@@ -81,4 +81,4 @@ Se questa informativa cambia, la nuova versione apparirà qui con una nuova data
 
 ## Contatti
 
-winsiner, {{contact}}
+Siner, {{contact}}

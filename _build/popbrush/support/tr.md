@@ -1,6 +1,6 @@
 # Popbrush yardım ve veri silme
 
-Popbrush, winsiner tarafından yapılmıştır. Oyunla ilgili sorularınız için {{contact}} adresine yazın. Hangi cihazı kullandığınızı ve ne olduğunu belirtin.
+Popbrush, Siner tarafından yapılmıştır. Oyunla ilgili sorularınız için {{contact}} adresine yazın. Hangi cihazı kullandığınızı ve ne olduğunu belirtin.
 
 ## Verilerinizi oyundan silme
 

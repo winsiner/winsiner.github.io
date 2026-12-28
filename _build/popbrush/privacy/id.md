@@ -2,7 +2,7 @@
 
 Berlaku mulai: {{date}}
 
-Kebijakan ini berlaku untuk game seluler Popbrush buatan winsiner (“kami”). Isinya menjelaskan apa yang disimpan game ini, di mana, dan mengapa. Untuk pertanyaan, tulis ke {{contact}}.
+Kebijakan ini berlaku untuk game seluler Popbrush buatan Siner (“kami”). Isinya menjelaskan apa yang disimpan game ini, di mana, dan mengapa. Untuk pertanyaan, tulis ke {{contact}}.
 
 ## Ringkasnya
 
@@ -81,4 +81,4 @@ Jika kebijakan ini berubah, versi baru akan muncul di sini dengan tanggal baru. 
 
 ## Kontak
 
-winsiner, {{contact}}
+Siner, {{contact}}

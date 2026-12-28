@@ -2,7 +2,7 @@
 
 En vigueur le {{date}}
 
-Cette politique concerne le jeu mobile Popbrush, créé par winsiner (« nous »). Elle explique ce que le jeu enregistre, où et pourquoi. Pour toute question, écrivez à {{contact}}.
+Cette politique concerne le jeu mobile Popbrush, créé par Siner (« nous »). Elle explique ce que le jeu enregistre, où et pourquoi. Pour toute question, écrivez à {{contact}}.
 
 ## En bref
 
@@ -81,4 +81,4 @@ Si cette politique change, la nouvelle version paraîtra ici avec une nouvelle d
 
 ## Contact
 
-winsiner, {{contact}}
+Siner, {{contact}}

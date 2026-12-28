@@ -2,7 +2,7 @@
 
 En vigor desde: {{date}}
 
-Esta política se aplica al juego para móviles Popbrush, creado por winsiner («nosotros»). Explica qué guarda el juego, dónde y por qué. Para cualquier pregunta, escribe a {{contact}}.
+Esta política se aplica al juego para móviles Popbrush, creado por Siner («nosotros»). Explica qué guarda el juego, dónde y por qué. Para cualquier pregunta, escribe a {{contact}}.
 
 ## En resumen
 
@@ -81,4 +81,4 @@ Si esta política cambia, la nueva versión aparecerá aquí con una fecha nueva
 
 ## Contacto
 
-winsiner, {{contact}}
+Siner, {{contact}}
